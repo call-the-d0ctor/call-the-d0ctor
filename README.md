@@ -22,7 +22,7 @@
         ㅤ<br>
         $\color{#E1F9BA}{\textsf{friends}}$<br>
         [darkheart](https://github.com/UNLEASH-NOLI)ㅤ
-        [subspace](https://github.com/GET-H4XX3D)ㅤ
+        [subspace](https://github.com/GET-HAXX3D)ㅤ
         [sword](https://github.com/RUST-010)<br>
         [vinestaff](https://github.com/VlSCARTE)ㅤ
         [biograft](https://github.com/echo-onslaught)<br>
